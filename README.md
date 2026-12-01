@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" alt="RASHAD Logo" width="220">
+  <img src="logo.png" alt="RASHAD Logo" width="800">
 </p>
 
 
