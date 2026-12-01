@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="logo.png" alt="RASHAD Logo" width="220">
+</p>
+
+
 # 🌿 RASHAD | رَشَد
 
 ### AI-Powered Household Sustainability Assistant
