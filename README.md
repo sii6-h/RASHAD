@@ -249,7 +249,7 @@ These safeguards aim to improve reliability, transparency, and responsible AI us
 ## 🇸🇦 Acknowledgment
 
 **This project was developed as part of the Developing Generative AI Solutions (AE-203) training program at SDAIA Academy.**
-Submitted by: Shmookh Almoliafai — academy: @SDAIAAcademy
+- Submitted by: Shmookh Almoliafai — academy: @SDAIAAcademy
 ---
 
 <p align="center">
