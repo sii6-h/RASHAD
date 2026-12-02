@@ -86,7 +86,6 @@ flowchart TD
 | **ChromaDB** | Vector database and similarity search |
 | **Pydantic** | Structured data validation |
 | **Gradio** | Interactive user interface |
-| **FastAPI** | API endpoints |
 | **Pytest** | Automated testing |
 
 ---
